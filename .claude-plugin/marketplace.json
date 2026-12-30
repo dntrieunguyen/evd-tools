@@ -1,0 +1,12 @@
+{
+  "name": "evd-tools",
+  "description": "Internal tools for test evidence",
+  "owner": { "name": "EVD Tools" },
+  "plugins": [
+    {
+      "name": "screenshot",
+      "source": "./plugins/screenshot",
+      "description": "Capture windows and DBeaver results as test evidence, crop them and mark cells in red (Windows)"
+    }
+  ]
+}

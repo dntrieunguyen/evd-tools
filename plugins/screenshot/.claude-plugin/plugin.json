@@ -1,0 +1,7 @@
+{
+  "name": "screenshot",
+  "version": "1.0.0",
+  "description": "Capture windows and DBeaver results as test evidence, crop them and mark cells in red (Windows)",
+  "author": { "name": "EVD Tools" },
+  "keywords": ["evidence", "screenshot", "dbeaver", "windows"]
+}
